@@ -1,0 +1,4 @@
+.env
+*.bak.*
+tugas_akhir/database/data/
+backups/
